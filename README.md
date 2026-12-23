@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/branding/obsidian-banner.svg" alt="PROMPTSHIELD — LLM application security" width="100%"/>
+</p>
+
 # PromptShield: Game-Theoretic Prompt Injection Defense Middleware
 
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/)
