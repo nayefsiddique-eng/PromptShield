@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="PROMPTSHIELD">
+  <rect width="1280" height="640" fill="#08090B"/>
+  <rect x="36" y="36" width="1208" height="568" fill="#0D0F13" stroke="#15171C" stroke-width="1.5"/>
+  <line x1="36" y1="104" x2="1244" y2="104" stroke="#15171C" stroke-width="1.5"/>
+  <line x1="860" y1="104" x2="860" y2="604" stroke="#15171C" stroke-width="1.5"/>
+
+  <text x="76" y="78" fill="#63748A" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="2.6">OBSIDIAN INTELLIGENCE  //  LLM PROMPT INJECTION FIREWALL</text>
+  <text x="1204" y="78" text-anchor="end" fill="#63748A" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="2">NAYEFSIDDIQUE-ENG</text>
+
+  <text x="76" y="268" fill="#E8EBF0" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="54" font-weight="600" letter-spacing="2">PROMPTSHIELD</text>
+  <line x1="76" y1="306" x2="210" y2="306" stroke="#A6ADB8" stroke-width="2"/>
+  <text x="76" y="362" fill="#A6ADB8" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="21">Model-agnostic game-theoretic middleware inspired by DataSentinel (IEEE S&amp;P 2025).</text>
+  <text x="76" y="544" fill="#63748A" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" letter-spacing="1.8">DEFENSIVE SECURITY  ·  APPLIED RESEARCH  ·  VERIFIED ARCHITECTURE</text>
+
+  <g transform="scale(1.22) translate(-115, -18)">
+        <circle cx="998" cy="290" r="74" fill="none" stroke="#15171C" stroke-width="1"/>
+        <circle cx="998" cy="290" r="48" fill="none" stroke="#63748A" stroke-width="0.9" stroke-dasharray="3 4"/>
+        <polygon points="998,242 1046,290 998,338 950,290" fill="none" stroke="#A6ADB8" stroke-width="0.9"/>
+        <circle cx="998" cy="290" r="4" fill="#E8EBF0"/>
+        <circle r="2.6" fill="#E8EBF0">
+          <animateMotion dur="9s" repeatCount="indefinite" path="M 998 242 L 1046 290 L 998 338 L 950 290 Z"/>
+        </circle></g>
+</svg>

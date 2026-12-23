@@ -4,3 +4,8 @@ __pycache__/
 .pytest_cache/
 .env
 results/
+*.db
+*.sqlite3
+node_modules/
+*.egg-info/
+temp.txt
