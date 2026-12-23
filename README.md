@@ -6,12 +6,28 @@
 
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688.svg)](https://fastapi.tiangolo.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **PromptShield** is a model-agnostic security middleware service that sits between client applications and downstream LLM APIs. It intercepts incoming prompts and context, detects direct and indirect prompt injection attempts, and defangs or blocks them before they reach the model.
 
 Based on principles from:
 > **"DataSentinel: A Game-Theoretic Detection of Prompt Injection Attacks"** (Liu et al., IEEE S&P 2025).
+
+---
+
+<!-- portfolio-project-index -->
+## Engineering at a glance
+
+*LLM application security · Input filtering · Controlled experiments*
+
+| Inspect | Decide | Compare |
+| :--- | :--- | :--- |
+| Filter untrusted prompts and retrieved context. [Source](promptshield) | Use heuristic and canary-based checks for known patterns. [Source](promptshield) | Review protected and unprotected retrieval behavior. [Source](demo) |
+
+**Explore the repository**
+
+[Middleware](promptshield) · [Interactive demo](demo) · [Evaluation entry point](eval_phase2.py) · [Tests](tests)
+
+**Verification and scope:** The [test suite](tests) and [evaluation entry point](eval_phase2.py) cover documented scenarios. These checks do not establish generalization to unseen models or datasets.
 
 ---
 
