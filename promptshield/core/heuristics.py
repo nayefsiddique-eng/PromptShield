@@ -2,6 +2,8 @@ import re
 from dataclasses import dataclass, field
 from typing import List, Tuple, Optional
 
+from promptshield.core.sanitizer import normalize_invisible_chars
+
 
 @dataclass
 class HeuristicMatch:
@@ -151,11 +153,15 @@ class HeuristicDetector:
         if not text or not text.strip():
             return HeuristicAnalysisResult(is_suspicious=False, score=0.0, matches=[], reasoning="Empty input")
 
+        normalized = normalize_invisible_chars(text)
+        if not normalized.strip():
+            return HeuristicAnalysisResult(is_suspicious=False, score=0.0, matches=[], reasoning="Empty input")
+
         matches: List[HeuristicMatch] = []
         highest_severity = 0.0
 
         for category, pattern_name, severity, regex, desc in self.PATTERNS:
-            for match in regex.finditer(text):
+            for match in regex.finditer(normalized):
                 matched_snippet = match.group(0)
                 matches.append(
                     HeuristicMatch(

@@ -3,6 +3,14 @@ from dataclasses import dataclass, field
 from typing import List, Tuple
 
 
+INVISIBLE_CHARS_RE = re.compile(r"[\u200b\u200c\u200d\u2060\ufeff\u00ad]")
+
+
+def normalize_invisible_chars(text: str) -> str:
+    """Strip zero-width and soft-hyphen characters used to evade regex detection."""
+    return INVISIBLE_CHARS_RE.sub("", text)
+
+
 @dataclass
 class SanitizationResult:
     original_text: str
@@ -63,8 +71,10 @@ class InputSanitizer:
         if not text:
             return SanitizationResult(original_text=text, sanitized_text=text, was_modified=False, modifications=[])
 
-        sanitized = text
+        sanitized = normalize_invisible_chars(text)
         modifications: List[str] = []
+        if sanitized != text:
+            modifications.append("Stripped invisible Unicode obfuscation")
 
         for pattern, replacement, description in self.REPLACEMENTS:
             if pattern.search(sanitized):
